@@ -1,0 +1,215 @@
+/* Container */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+}
+
+/* Main body layout */
+.main-body {
+  display: flex;
+  height: 100vh;
+}
+
+/* Sidebar (card1) */
+.card1 {
+  width: 220px;
+  height: 100vh;
+  background-color: #ffffff;
+  border-right: 1px solid #e0e0e0;
+  padding: 20px 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.side-link {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  color: #333;
+  padding: 10px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.side-link:hover {
+  background-color: #f0f0f0;
+}
+
+.icon {
+  margin-right: 10px;
+  font-size: 20px;
+  color: #0b69ff;
+}
+
+.sidebar-bottom .images {
+  display: flex;
+  margin: 10px 0;
+}
+
+.sidebar-bottom .icons {
+  width: 30px;
+  margin: 0 5px;
+  cursor: pointer;
+}
+
+/* Content area (card2) */
+.card2 {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.inner {
+  background-color: #e8f0fe;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.logo {
+  width: 140px;
+  margin-bottom: 10px;
+}
+
+.cancelMark {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.getit {
+  margin-top: 10px;
+  padding: 8px 16px;
+  border: none;
+  background-color: #0b69ff;
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.getit:hover {
+  background-color: #084bb5;
+}
+
+/* Search */
+.search-container {
+  display: flex;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.search-element {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.search-container button {
+  border: none;
+  background: #0b69ff;
+  color: #fff;
+  padding: 8px 12px;
+  margin-left: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.search-container button:hover {
+  background: #084bb5;
+}
+
+.search {
+  font-size: 20px;
+}
+
+/* Videos list */
+.videos-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  grid-gap: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+.video-card {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+
+.video-card:hover {
+  transform: translateY(-5px);
+}
+
+.thumbnail {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.video-info {
+  display: flex;
+  padding: 10px;
+}
+
+.channel-logo {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #222;
+  margin: 0;
+}
+
+.channel-name,
+.views-date {
+  font-size: 12px;
+  color: #666;
+  margin: 2px 0;
+}
+
+/* Loader + Failure + No Video */
+.loader-container,
+.failure-view,
+.no-video {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  text-align: center;
+}
+
+.failure-img,
+.novideo {
+  width: 200px;
+  margin-bottom: 20px;
+}
+
+.failure-view button {
+  padding: 8px 16px;
+  border: none;
+  background-color: #0b69ff;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.failure-view button:hover {
+  background-color: #084bb5;
+}

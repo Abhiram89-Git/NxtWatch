@@ -1,0 +1,44 @@
+.logo {
+  width: 150px;
+  height: 40px;
+}
+.header {
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  justify-items: center;
+}
+.profile {
+  height: 40px;
+  width: 40px;
+  margin-right: 50px;
+}
+.theme {
+  display: flex;
+  justify-items: center;
+  justify-content: space-around;
+}
+.button {
+  margin-left: 10px;
+  background-color: transparent;
+  color: #3b82f6;
+  border: solid 2px;
+  border-radius: 3px;
+  outline: none;
+}
+.moon {
+  height: 30px;
+  width: 30px;
+  align-self: center;
+  margin-right: 50px;
+  color: black;
+}
+.theme-button {
+  background-color: transparent;
+}
+.popup-content {
+  width: 50vw;
+  height: 30vh;
+  border-radius: 10px;
+  background-color: none;
+}

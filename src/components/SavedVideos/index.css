@@ -1,0 +1,11 @@
+.saved {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.saved-img {
+  height: 300px;
+  width: 400px;
+  margin-top: 50px;
+}

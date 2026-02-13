@@ -1,0 +1,105 @@
+/* index.css */
+
+/* Container for the whole video page */
+.video-container {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Video title */
+.video-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #1a1a1a;
+}
+
+/* Video info section (channel logo + details) */
+.video-info {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+/* Channel logo */
+.channel-logo {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-right: 15px;
+}
+
+/* Channel details (name + views/date) */
+.channel-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.channel-name {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.views-date {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Video description */
+.video-description {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Loader container */
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 300px;
+}
+
+/* Error text */
+.error-text {
+  text-align: center;
+  font-size: 18px;
+  color: red;
+  margin-top: 50px;
+}
+.likedislike {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.action-btn {
+  border: none;
+  outline: none;
+  background-color: transparent;
+  margin-right: 5px;
+}
+.action-btn {
+  border: none;
+  cursor: pointer;
+  margin-right: 12px;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+}
+
+.action-btn .icon {
+  margin-right: 6px;
+  font-size: 20px;
+}
+
+.action-btn.active {
+  color: blue;
+}
+.video-actions {
+  display: flex;
+}
